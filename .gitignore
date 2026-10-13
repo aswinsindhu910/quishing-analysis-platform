@@ -1,0 +1,30 @@
+
+# Python environment
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node.js dependencies
+node_modules/
+.next/
+out/
+coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Investigation evidence
+storage/
+*.eml
+*.msg
+*.pst
+*.mbox
+
+# Logs
+*.log
+
+# macOS files
+.DS_Store
